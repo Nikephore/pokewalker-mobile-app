@@ -8,7 +8,7 @@ Juego para Android en el que caminas para capturar Pokémon, como con un Pokéwa
 
 Gratis, para Android 14 o posterior.
 
-<img src="docs/paseo.gif" width="256" alt="Paseo por el Volcán con Pikachu y 6.418 pasos. Después, el viaje de una ruta a otra: es de noche, pasan un prado y un cartel de madera, y amanece junto al volcán.">
+<img src="docs/paseo.gif" width="256" alt="Paseo por la Senda Ígnea con Pikachu y 6.418 pasos. Después, el viaje de una ruta a otra: es de noche, pasan un prado y un cartel de madera, y amanece junto al volcán.">
 
 ## Qué se puede hacer
 
@@ -16,13 +16,19 @@ Gratis, para Android 14 o posterior.
 
 Toca el arbusto que se mueva, combate por turnos y captura al Pokémon que salga.
 
-<img src="docs/captura.gif" width="256" alt="Un arbusto se mueve y sale Scorbunny. Pikachu esquiva, ataca y la pantalla dice «¡Captura lograda!».">
+<img src="docs/captura.gif" width="256" alt="Un arbusto se mueve y sale Machop. Pikachu esquiva, ataca y la pantalla dice «¡Captura lograda!».">
 
-### Abrir rutas
+### Recorrer nueve regiones
 
-Hay 24 rutas y cada una tiene sus propios Pokémon. Al avanzar en una, puedes abrir otra vecina.
+Camina por 164 rutas y cuevas, de Kanto a Paldea, con los Pokémon que viven allí en los juegos. Al avanzar en una, puedes abrir otra vecina.
 
-<img src="docs/rutas.png" width="256" alt="Mapa con las rutas unidas por caminos, como Volcán, Ciudad o Prado abierto, y el botón «Abrir Playa larga».">
+<img src="docs/rutas.png" width="256" alt="Mapa del mundo con Johto y Kanto unidas, Hoenn al sur y los caminos entre sus ciudades.">
+
+### Retar gimnasios
+
+Elige tres Pokémon y gana las medallas de cada región. Con la mitad, puedes viajar a la siguiente.
+
+<img src="docs/gimnasios.png" width="256" alt="Misty, de tipo agua, espera en su gimnasio. Debajo, un equipo con Pikachu, Ledyba y Turtwig, y el botón «Empezar combate».">
 
 ### Buscar legendarios
 
@@ -38,7 +44,7 @@ Desentierra fósiles, piedras y otros objetos antes de que se derrumbe la pared.
 
 ### Jugar a minijuegos
 
-Apila bolas de helado, cuenta los Pokémon de una estampida o levanta cartas sin tocar un Voltorb.
+Apila bolas de helado, cuenta los Pokémon de una estampida o levanta cartas sin tocar un Voltorb. Cada minijuego te espera en un lugar del mapa.
 
 <img src="docs/minijuegos.png" width="256" alt="Torre de helado con tres bolas sobre un cucurucho, mientras Pikachu mira desde el suelo.">
 
